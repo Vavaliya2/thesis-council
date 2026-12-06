@@ -1,0 +1,15 @@
+{
+  "name": "thesis-research-council",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "A persistent academic research workspace with a staged multi-model thesis council.",
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@netlify/blobs": "11.1.12"
+  },
+  "scripts": {
+    "dev": "netlify dev",
+    "deploy": "netlify deploy --prod"
+  }
+}
